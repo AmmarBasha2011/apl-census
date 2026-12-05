@@ -1,0 +1,20 @@
+{
+  "name": "census",
+  "package": "census",
+  "version": "1.0.0",
+  "title": "مكتبة census — مكتبة census للغة APL للغة APL",
+  "description": "مكتبة census للغة APL. كلمات عربية للغة APL تلف حزمة census.",
+  "entry": "census_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "census"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "census"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-census"
+}
